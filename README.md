@@ -34,14 +34,6 @@ I'm a doctoral researcher at the **University of Hamburg** (since July 2026), wo
 | 2026 | **U-KAN for Multi-Nuclei Segmentation Using an Adaptive Sliding Window Approach** | *Int. J. Imaging Systems & Technology* (Wiley) | [Paper](https://doi.org/10.1002/ima.70283) · [Code](https://github.com/Mr-UsmanAli/Nuclei-U-KAN) |
 | 2026 | Attention-Based Segmentation Model for tissue boundary detection | *Computerized Medical Imaging and Graphics* (under review) | n/a |
 
-### 📌 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**Nuclei-U-KAN**](https://github.com/Mr-UsmanAli/Nuclei-U-KAN) | U-Net + Kolmogorov–Arnold Network blocks for multi-class nuclei segmentation; Dice **0.969** on MoNuSAC | PyTorch |
-| [**Online-Fraud-Detection-Using-ML**](https://github.com/Mr-UsmanAli/Online-Fraud-Detection-Using-ML) | Fraud classifier on 6M+ synthetic payment transactions with a Streamlit web app | PyCaret · scikit-learn · Streamlit |
-| [**Personality-Prediction-Using-CV**](https://github.com/Mr-UsmanAli/Personality-Prediction-Using-CV) | Desktop app that parses a CV and predicts a Big-Five personality type | scikit-learn · NLTK · Tkinter |
-| [**Google-Image-Scraping**](https://github.com/Mr-UsmanAli/Google-Image-Scraping) | Selenium tool to build image datasets from Google Images | Selenium · Pillow |
 
 ### 🛠️ Tools
 
