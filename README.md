@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Doctoral Researcher · University of Hamburg</b><br>
-  Privacy-preserving, federated AI for healthcare · Computational pathology
+  Privacy-preserving, federated AI for healthcare
 </p>
 
 <p align="center">
@@ -27,12 +27,6 @@ I'm a doctoral researcher at the **University of Hamburg** (since July 2026), wo
 
 `Federated Learning` · `Privacy-Preserving ML` · `Healthcare AI` · `Computational Pathology` · `Edge AI & Distributed ML` · `Foundation Models for Medicine` · `Trustworthy & Explainable AI`
 
-### 📄 Publications
-
-| Year | Title | Venue | Links |
-|:---:|---|---|---|
-| 2026 | **U-KAN for Multi-Nuclei Segmentation Using an Adaptive Sliding Window Approach** | *Int. J. Imaging Systems & Technology* (Wiley) | [Paper](https://doi.org/10.1002/ima.70283) · [Code](https://github.com/Mr-UsmanAli/Nuclei-U-KAN) |
-| 2026 | Attention-Based Segmentation Model for tissue boundary detection | *Computerized Medical Imaging and Graphics* (under review) | n/a |
 
 
 ### 🛠️ Tools
